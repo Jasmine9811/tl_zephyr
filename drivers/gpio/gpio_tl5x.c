@@ -339,7 +339,6 @@ static void gpio_tl5x_irq_handler(const struct device *dev)
 {
 	struct gpio_tl5x_data *data = dev->data;
 	const struct gpio_tl5x_config *cfg = dev->config;
-	uint8_t irq = GET_IRQ_NUM(dev);
 
 	gpio_port_value_t current_pins = GET_GPIO(dev)->input;
 	gpio_port_value_t changed_pins0 =
